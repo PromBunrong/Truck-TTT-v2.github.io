@@ -1,0 +1,8 @@
+streamlit
+streamlit-autorefresh
+pandas
+plotly
+openpyxl
+xlsxwriter
+streamlit-aggrid
+streamlit-option-menu
